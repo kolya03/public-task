@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://online.metro-cc.ru",
+    "name": "METRO",
+    "description": "Ближайшая доставка сегодня 21:00-23:00",
+    "imageUrl": "https://.png"
+  },
+  {
+    "url": "https://www.auchan.ru",
+    "name": "Ашан",
+    "description": "Ближайшая доставка сегодня 18:00-20:00",
+    "imageUrl": "https://.png"
+  },
+  {
+    "url": "https://vkusvill.ru",
+    "name": "ВкусВилл",
+    "description": "Быстрая доставка от 20 до 60 минут",
+    "imageUrl": "https://.png"
+  },
+  {
+    "url": "https://victoria-group.ru",
+    "name": "ВИКТОРИЯ",
+    "description": "Ближайшая доставка сегодня 17:00-19:00",
+    "imageUrl": "https://.png"
+  }
+]
